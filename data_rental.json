@@ -1,0 +1,40 @@
+{
+    "daftar_iphone_stok": [
+        {
+            "id": 1,
+            "model": "iPhone 13",
+            "harga_per_hari": 80000,
+            "tersedia": true,
+            "kelengkapan": "Hanya cas",
+            "stok": 1
+        },
+        {
+            "id": 2,
+            "model": "iPhone 13",
+            "harga_per_hari": 80000,
+            "tersedia": true,
+            "kelengkapan": "Hanya cas",
+            "stok": 1
+        },
+        {
+            "id": 3,
+            "model": "iPhone 13",
+            "harga_per_hari": 80000,
+            "tersedia": true,
+            "kelengkapan": "Hanya cas",
+            "stok": 1
+        }
+    ],
+    "daftar_sewaan_pelanggan": [
+        {
+            "nama_pelanggan": "RAVA",
+            "nomor_ktp": "3508052301070005",
+            "id_iphone": 1,
+            "tanggal_mulai_sewa": "2025-12-06 20:28:46.210474",
+            "jumlah_hari": 1,
+            "total_harga": 100000.0,
+            "tanggal_kembali": "2025-12-06 20:58:39.316709",
+            "denda": 0.0
+        }
+    ]
+}
